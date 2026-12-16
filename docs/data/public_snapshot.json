@@ -1,17 +1,17 @@
 {
   "schema_version": "public-v1",
-  "generated_at_utc": "2026-12-15T13:51:00.925697+00:00",
-  "data_as_of": "2026-12-15",
-  "source_snapshot_at": "2026-12-15T13:50:43.921205+00:00",
+  "generated_at_utc": "2026-12-16T11:50:10.226693+00:00",
+  "data_as_of": "2026-12-16",
+  "source_snapshot_at": "2026-12-16T11:49:53.154463+00:00",
   "strategy": {
     "start": "2016-05-03",
-    "end": "2026-12-15",
-    "cagr": 0.15019920105194706,
+    "end": "2026-12-16",
+    "cagr": 0.14860413028870512,
     "max_drawdown": -0.2727934521298744,
-    "sharpe": 0.9261135489039289,
-    "latest_return": -0.0034694836576599775,
-    "latest_nav": 8.829655252949594,
-    "latest_index_points": 4418.257404823469
+    "sharpe": 0.9175548248497009,
+    "latest_return": -0.014252311828138575,
+    "latest_nav": 8.703812252949595,
+    "latest_index_points": 4355.287022552942
   },
   "nav_daily": [
     {
@@ -12918,6 +12918,11 @@
       "date": "2026-12-15",
       "nav": 8.8296552529,
       "index_points": 4418.257405
+    },
+    {
+      "date": "2026-12-16",
+      "nav": 8.7038122529,
+      "index_points": 4355.287023
     }
   ],
   "factor_highlights": [
@@ -12953,242 +12958,242 @@
     }
   ],
   "daily_public": {
-    "as_of": "2026-12-15",
-    "wukong_index_points": 4418.257404823469,
-    "daily_return": -0.0034694836576599775,
+    "as_of": "2026-12-16",
+    "wukong_index_points": 4355.287022552942,
+    "daily_return": -0.014252311828138575,
     "has_rebalance": false,
     "pit_status": "pass"
   },
   "daily_brief": {
-    "as_of": "2026-12-15",
-    "previous_date": "2026-12-14",
-    "index_points": 4418.257404823469,
-    "index_daily_change": -0.0034694836576599775,
-    "nav_amount": 8829655.252949595,
-    "nav_daily_change": -0.0034694836576599775,
-    "ytd_return": -0.012429755229689143,
-    "cumulative_return": 3.4182574048234695,
-    "historical_cagr": 0.15019920105194706,
+    "as_of": "2026-12-16",
+    "previous_date": "2026-12-15",
+    "index_points": 4355.287022552942,
+    "index_daily_change": -0.014252311828138686,
+    "nav_amount": 8703812.252949595,
+    "nav_daily_change": -0.014252311828138575,
+    "ytd_return": -0.02650491431034685,
+    "cumulative_return": 3.3552870225529423,
+    "historical_cagr": 0.14860413028870512,
     "historical_max_drawdown": -0.2727934521298744,
-    "historical_sharpe": 0.9261135489039289,
+    "historical_sharpe": 0.9175548248497009,
     "action_count": 0,
     "action_text": "今日无模型调仓",
     "pit_status": "pass",
     "data_status": "数据已通过当前可用口径校验。 数据时点校验通过。",
-    "conclusion": "今日无模型调仓。净值较上一可用账本日 2026-12-14 变动 -0.35%。本简报只呈现指数、组合和行业层结果。数据已通过当前可用口径校验。 数据时点校验通过。",
+    "conclusion": "今日无模型调仓。净值较上一可用账本日 2026-12-15 变动 -1.43%。本简报只呈现指数、组合和行业层结果。数据已通过当前可用口径校验。 数据时点校验通过。",
     "industry": {
       "status": "pass",
-      "coverage": 93,
+      "coverage": 92,
       "total": 93,
-      "observation": "本次行业观察覆盖指数样本 93/93 只，按期末市值加权、以最近两个可用收盘日计算；领涨/领跌优先在至少两只样本的行业中判定。领涨行业为轨交设备（+0.82%，4只），领跌行业为电网设备（-5.25%，2只）。",
+      "observation": "本次行业观察覆盖指数样本 92/93 只，按期末市值加权、以最近两个可用收盘日计算；领涨/领跌优先在至少两只样本的行业中判定。领涨行业为软件服务（+1.86%，2只），领跌行业为服装家纺（-2.82%，4只）。",
       "leader": {
-        "industry": "轨交设备",
-        "count": 4,
-        "weighted_return": 0.008169641006740797,
-        "mean_return": 0.005690895872141151,
-        "positive_ratio": 1.0,
-        "weight_share": 0.0758782554428165
+        "industry": "软件服务",
+        "count": 2,
+        "weighted_return": 0.01855864883550343,
+        "mean_return": 0.0214137133793493,
+        "positive_ratio": 0.5,
+        "weight_share": 0.00749437469915868
       },
       "laggard": {
-        "industry": "电网设备",
-        "count": 2,
-        "weighted_return": -0.05245980159892696,
-        "mean_return": -0.0164143659209448,
-        "positive_ratio": 0.5,
-        "weight_share": 0.044835747551341266
+        "industry": "服装家纺",
+        "count": 4,
+        "weighted_return": -0.028208965956971543,
+        "mean_return": -0.0281028673108156,
+        "positive_ratio": 0.0,
+        "weight_share": 0.015374517214456965
       },
       "rows": [
         {
-          "industry": "轨交设备",
-          "count": 4,
-          "weighted_return": 0.008169641006740797,
-          "positive_ratio": 1.0,
-          "weight_share": 0.0758782554428165
+          "industry": "软件服务",
+          "count": 2,
+          "weighted_return": 0.01855864883550343,
+          "positive_ratio": 0.5,
+          "weight_share": 0.00749437469915868
         },
         {
           "industry": "光伏设备",
           "count": 2,
-          "weighted_return": 0.00770294921472294,
-          "positive_ratio": 1.0,
-          "weight_share": 0.041458381172924816
-        },
-        {
-          "industry": "汽车零部件",
-          "count": 5,
-          "weighted_return": 0.005443667298657857,
-          "positive_ratio": 0.8,
-          "weight_share": 0.018280844007876208
-        },
-        {
-          "industry": "中药",
-          "count": 2,
-          "weighted_return": 0.0051537241367171915,
+          "weighted_return": -0.0021969703413953477,
           "positive_ratio": 0.5,
-          "weight_share": 0.022908973313084724
-        },
-        {
-          "industry": "环境治理",
-          "count": 5,
-          "weighted_return": 0.00484860171994251,
-          "positive_ratio": 0.6,
-          "weight_share": 0.04862050009404275
-        },
-        {
-          "industry": "基础建设",
-          "count": 2,
-          "weighted_return": 0.004629506482401121,
-          "positive_ratio": 0.5,
-          "weight_share": 0.03636213803614443
-        },
-        {
-          "industry": "化学制品",
-          "count": 3,
-          "weighted_return": 0.004566729845815413,
-          "positive_ratio": 0.3333333333333333,
-          "weight_share": 0.03266569600774045
-        },
-        {
-          "industry": "包装印刷",
-          "count": 3,
-          "weighted_return": 0.0020918750180371625,
-          "positive_ratio": 0.6666666666666666,
-          "weight_share": 0.011109303785104423
-        },
-        {
-          "industry": "通用设备",
-          "count": 2,
-          "weighted_return": 0.00017324727293443668,
-          "positive_ratio": 0.5,
-          "weight_share": 0.03733832109907316
-        },
-        {
-          "industry": "医疗器械",
-          "count": 4,
-          "weighted_return": -8.472244456546142e-05,
-          "positive_ratio": 0.5,
-          "weight_share": 0.01871933181858478
-        },
-        {
-          "industry": "电子商务",
-          "count": 2,
-          "weighted_return": -0.002920908838551867,
-          "positive_ratio": 0.0,
-          "weight_share": 0.008329679268244095
-        },
-        {
-          "industry": "纺织制造",
-          "count": 2,
-          "weighted_return": -0.0030690658226705807,
-          "positive_ratio": 0.5,
-          "weight_share": 0.01125255297410629
-        },
-        {
-          "industry": "商用车",
-          "count": 2,
-          "weighted_return": -0.005981348152402425,
-          "positive_ratio": 0.5,
-          "weight_share": 0.00749708592329267
-        },
-        {
-          "industry": "IT设备",
-          "count": 5,
-          "weighted_return": -0.006682064108369819,
-          "positive_ratio": 0.8,
-          "weight_share": 0.051277193650769146
-        },
-        {
-          "industry": "一般零售",
-          "count": 2,
-          "weighted_return": -0.006884891667504879,
-          "positive_ratio": 0.0,
-          "weight_share": 0.009034914776380866
-        },
-        {
-          "industry": "化学制药",
-          "count": 3,
-          "weighted_return": -0.0077913976904830755,
-          "positive_ratio": 0.0,
-          "weight_share": 0.03937820317161877
+          "weight_share": 0.04196635644024975
         },
         {
           "industry": "化学原料",
           "count": 2,
-          "weighted_return": -0.008881887010214955,
-          "positive_ratio": 0.5,
-          "weight_share": 0.0405898052662352
+          "weighted_return": -0.004556526893325055,
+          "positive_ratio": 0.0,
+          "weight_share": 0.04099030628813056
+        },
+        {
+          "industry": "化学制品",
+          "count": 3,
+          "weighted_return": -0.006683928463961491,
+          "positive_ratio": 0.3333333333333333,
+          "weight_share": 0.032916473782758596
+        },
+        {
+          "industry": "基础建设",
+          "count": 2,
+          "weighted_return": -0.007505627108939995,
+          "positive_ratio": 0.0,
+          "weight_share": 0.03661120822480015
+        },
+        {
+          "industry": "环境治理",
+          "count": 5,
+          "weighted_return": -0.008384022992094781,
+          "positive_ratio": 0.0,
+          "weight_share": 0.04891121352191046
+        },
+        {
+          "industry": "电子商务",
+          "count": 2,
+          "weighted_return": -0.008405742716208862,
+          "positive_ratio": 0.0,
+          "weight_share": 0.00837933758484013
+        },
+        {
+          "industry": "IT设备",
+          "count": 5,
+          "weighted_return": -0.010593328995892496,
+          "positive_ratio": 0.2,
+          "weight_share": 0.05146729955619428
+        },
+        {
+          "industry": "轨交设备",
+          "count": 4,
+          "weighted_return": -0.011166307113481164,
+          "positive_ratio": 0.0,
+          "weight_share": 0.07611705692551111
+        },
+        {
+          "industry": "包装印刷",
+          "count": 3,
+          "weighted_return": -0.011606458697456589,
+          "positive_ratio": 0.0,
+          "weight_share": 0.011139016902388076
+        },
+        {
+          "industry": "汽车零部件",
+          "count": 5,
+          "weighted_return": -0.01249739363958107,
+          "positive_ratio": 0.0,
+          "weight_share": 0.018313261891436877
+        },
+        {
+          "industry": "通用设备",
+          "count": 2,
+          "weighted_return": -0.012788496521667195,
+          "positive_ratio": 0.0,
+          "weight_share": 0.03739495024170945
+        },
+        {
+          "industry": "化学制药",
+          "count": 2,
+          "weighted_return": -0.014370881261414234,
+          "positive_ratio": 0.0,
+          "weight_share": 0.03487709552532364
+        },
+        {
+          "industry": "医疗器械",
+          "count": 4,
+          "weighted_return": -0.015193838473681835,
+          "positive_ratio": 0.0,
+          "weight_share": 0.018701102489872154
         },
         {
           "industry": "航空机场",
           "count": 2,
-          "weighted_return": -0.009968626521479151,
+          "weighted_return": -0.015642888063220846,
           "positive_ratio": 0.0,
-          "weight_share": 0.03936253883874852
-        },
-        {
-          "industry": "服装家纺",
-          "count": 4,
-          "weighted_return": -0.011573510890730844,
-          "positive_ratio": 0.25,
-          "weight_share": 0.015595546017212832
-        },
-        {
-          "industry": "软件服务",
-          "count": 2,
-          "weighted_return": -0.0447884685151567,
-          "positive_ratio": 0.0,
-          "weight_share": 0.007259169679118411
+          "weight_share": 0.03930812830061792
         },
         {
           "industry": "电网设备",
           "count": 2,
-          "weighted_return": -0.05245980159892696,
-          "positive_ratio": 0.5,
-          "weight_share": 0.044835747551341266
+          "weighted_return": -0.017374718230392806,
+          "positive_ratio": 0.0,
+          "weight_share": 0.04469425309593067
+        },
+        {
+          "industry": "商用车",
+          "count": 2,
+          "weighted_return": -0.01800471332476305,
+          "positive_ratio": 0.0,
+          "weight_share": 0.0074684649204627375
+        },
+        {
+          "industry": "中药",
+          "count": 2,
+          "weighted_return": -0.02100111706511112,
+          "positive_ratio": 0.0,
+          "weight_share": 0.022752470641341872
+        },
+        {
+          "industry": "纺织制造",
+          "count": 2,
+          "weighted_return": -0.021665583637683103,
+          "positive_ratio": 0.0,
+          "weight_share": 0.011168266163671496
+        },
+        {
+          "industry": "一般零售",
+          "count": 2,
+          "weighted_return": -0.02268945685579522,
+          "positive_ratio": 0.0,
+          "weight_share": 0.008957874154477555
+        },
+        {
+          "industry": "服装家纺",
+          "count": 4,
+          "weighted_return": -0.028208965956971543,
+          "positive_ratio": 0.0,
+          "weight_share": 0.015374517214456965
         }
       ]
     },
     "benchmarks": [
       {
         "name": "沪深300",
-        "date": "2026-12-15",
-        "close": 3991.33,
-        "change": -0.0017307572062777998
+        "date": "2026-12-16",
+        "close": 3995.2,
+        "change": 0.000969601611492843
       },
       {
         "name": "上证综指",
-        "date": "2026-12-15",
-        "close": 3627.56,
-        "change": -0.001384686958891601
+        "date": "2026-12-16",
+        "close": 3622.14,
+        "change": -0.0014941172578814
       },
       {
         "name": "深证成指",
-        "date": "2026-12-15",
-        "close": 10771.87,
-        "change": 0.0021388274871430024
+        "date": "2026-12-16",
+        "close": 10806.19,
+        "change": 0.0031860763265803005
       },
       {
         "name": "创业板指",
-        "date": "2026-12-15",
-        "close": 2329.16,
-        "change": 0.002807150483931986
+        "date": "2026-12-16",
+        "close": 2359.21,
+        "change": 0.012901646945679968
       },
       {
         "name": "上证红利",
-        "date": "2026-12-15",
-        "close": 3342.09,
-        "change": -0.00013462815703024766
+        "date": "2026-12-16",
+        "close": 3339.66,
+        "change": -0.000727089934741576
       },
       {
         "name": "中证红利",
-        "date": "2026-12-15",
-        "close": 5606.22,
-        "change": 0.002686364286736298
+        "date": "2026-12-16",
+        "close": 5575.57,
+        "change": -0.00546714185315611
       },
       {
         "name": "深证红利",
-        "date": "2026-12-15",
-        "close": 7468.89,
-        "change": -0.00020882276168099345
+        "date": "2026-12-16",
+        "close": 7428.32,
+        "change": -0.005431864708142831
       }
     ]
   },
